@@ -1,0 +1,7 @@
+path: D:\Aimodel\dataset\full.v1i.yolov11
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 24
+names: ['Actinobacillus equuli', 'Actinobacillus pleuropneumoniae', 'Aeromonas hydrophila', 'Bacillus cereus', 'Bibersteinia trehalosi', 'Bordetella bronchiseptica', 'Brachyspira hyodysenteriae', 'Campylobacter jejuni', 'Clostridium perfringens', 'Enterococcus faecalis', 'Erysipelothrix rhusiopathiae', 'Escherichia coli', 'Haemophilus parasuis', 'Histophilus somni', 'Klebsiella pneumoniae', 'Mannheimia haemolytica', 'Pasteurella multocida', 'Pseudomonas aeruginosa', 'Salmonella', 'Staphylococcus aureus', 'Staphylococcus epidermidis', 'Staphylococcus hyicus', 'Streptococcus suis', 'Trueperella pyogenes']
