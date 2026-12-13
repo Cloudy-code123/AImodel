@@ -1,2 +1,2 @@
-This is AI model  
-Bacteria detection
+This is AI model.
+Bacteria detection.
